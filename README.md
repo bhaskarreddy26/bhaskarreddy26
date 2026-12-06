@@ -110,26 +110,6 @@ I am a **Full-Stack Software Engineer** and **Computer Science (AI) undergraduat
 <a href="https://github.com/bhaskarreddy26">
   <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=bhaskarreddy26&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0&border_color=1e293b" alt="Bhaskar's GitHub stats" />
 </a>
-<a href="https://github.com/bhaskarreddy26">
-  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=bhaskarreddy26&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&border_color=1e293b&langs_count=6" alt="Top languages" />
-</a>
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=bhaskarreddy26&background=0d1117&border=1e293b&ring=38bdf8&fire=22d3ee&currStreakLabel=38bdf8&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" alt="GitHub streak stats" width="68%" />
-
-<br /><br />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhaskarreddy26&theme=tokyonight" alt="Contribution activity graph" width="96%" />
-
-<br /><br />
-
-<!-- 3D Isometric Contribution Graph (generated via GitHub Actions) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg" />
-  <img alt="3D Isometric GitHub Contribution Graph" src="./profile-3d-contrib/profile-night-rainbow.svg" width="96%" />
-</picture>
 
 </div>
 
