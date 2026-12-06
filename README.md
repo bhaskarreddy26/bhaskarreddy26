@@ -108,10 +108,10 @@ I am a **Full-Stack Software Engineer** and **Computer Science (AI) undergraduat
 <div align="center">
 
 <a href="https://github.com/bhaskarreddy26">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=bhaskarreddy26&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0&border_color=1e293b" alt="Bhaskar's GitHub stats" />
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=bhaskarreddy26&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0&border_color=1e293b" alt="Bhaskar's GitHub stats" />
 </a>
 <a href="https://github.com/bhaskarreddy26">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaskarreddy26&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&border_color=1e293b&langs_count=6" alt="Top languages" />
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=bhaskarreddy26&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&border_color=1e293b&langs_count=6" alt="Top languages" />
 </a>
 
 <br />
@@ -120,7 +120,7 @@ I am a **Full-Stack Software Engineer** and **Computer Science (AI) undergraduat
 
 <br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhaskarreddy26&bg_color=0d1117&color=94a3b8&line=38bdf8&point=22d3ee&area=true&area_color=1e1b4b&border_color=1e293b&custom_title=Contribution%20Activity%20Graph" alt="Contribution activity graph" width="96%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhaskarreddy26&theme=tokyonight" alt="Contribution activity graph" width="96%" />
 
 <br /><br />
 
