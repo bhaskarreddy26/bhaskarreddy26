@@ -1,20 +1,21 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=180&section=header&text=Bhaskar%20Reddy%20J%20S&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Developer%20%E2%80%A2%20Open-Source%20Contributor&descAlignY=62&descSize=16" width="100%" />
+<!-- Minimal Dark Developer Hero Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:0f172a&height=190&section=header&text=Bhaskar%20Reddy%20J%20S&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=63&descSize=15" width="100%" alt="Bhaskar Reddy J S banner" />
 
-<!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/bhaskarreddy26">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+AI+Agents%2C+Self-Healing+CI%2FCD+%26+Full-Stack+Apps;Contributing+to+Open+Source+(FOSSASIA%2Fvisdom+%26+more);Python+%E2%80%A2+TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Java" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Building+Full-Stack+Systems%2C+REST+APIs+%26+AI+Developer+Tools;Open-Source+Contributor+%40+FOSSASIA%2Fvisdom+%26+Community+Projects;TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Python" alt="Typing animation" />
 </a>
 
-<br />
+<p>Software Engineer focused on scalable full-stack web applications, backend architecture, and practical AI tooling.</p>
 
-<!-- Profile Badges -->
-[![GitHub Followers](https://img.shields.io/github/followers/bhaskarreddy26?style=for-the-badge&logo=github&color=1e293b&labelColor=0f172a)](https://github.com/bhaskarreddy26?tab=followers)
-[![Profile Views](https://komarev.com/ghpvc/?username=bhaskarreddy26&style=for-the-badge&color=3b82f6&label=PROFILE+VIEWS)](https://github.com/bhaskarreddy26)
-[![Open Source](https://img.shields.io/badge/Open%20Source-Contributor-10b981?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Abhaskarreddy26)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-ef4444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhaskarreddy2006js@gmail.com)
+<p>
+  <a href="https://github.com/bhaskarreddy26"><img src="https://img.shields.io/badge/GitHub-bhaskarreddy26-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/bhaskar-reddy-485575319/"><img src="https://img.shields.io/badge/LinkedIn-Bhaskar%20Reddy-0d1117?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/bhaskarreddy2006/"><img src="https://img.shields.io/badge/LeetCode-bhaskarreddy2006-0d1117?style=for-the-badge&logo=leetcode&logoColor=22d3ee" alt="LeetCode" /></a>
+  <a href="https://portfolio-ten-coral-4wupum6ge1.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live%20Site-0d1117?style=for-the-badge&logo=vercel&logoColor=818cf8" alt="Portfolio" /></a>
+  <a href="mailto:bhaskarreddy2006js@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
+</p>
 
 </div>
 
@@ -22,92 +23,144 @@
 
 ### About Me
 
-I'm **Bhaskar Reddy J S**, a developer based in **Bengaluru, India** focused on **AI/ML systems**, **autonomous developer tooling**, and **modern full-stack web applications**. Recently, I've been actively contributing to **open-source projects**—shipping bug fixes and new visualization features upstream.
+I am a **Full-Stack Software Engineer** and **Computer Science (AI) undergraduate** based in India, focused on building reliable web platforms, backend services, and AI-assisted developer tooling.
 
-- **Current Focus:** Open-source contributions, local SLM-powered CI/CD & agent skills, and TypeScript/Next.js full-stack engineering
-- **Open Source:** Active contributor to [`fossasia/visdom`](https://github.com/fossasia/visdom) and community repositories
-- **Reach me:** [`bhaskarreddy2006js@gmail.com`](mailto:bhaskarreddy2006js@gmail.com)
-
----
-
-### Open-Source Contributions
-
-| Organization / Repo | Contribution | Status | PR |
-| :--- | :--- | :---: | :---: |
-| **FOSSASIA** (`fossasia/visdom`) | `feat: add vis.gif() for animated GIF visualization` | `Open` | [#2189](https://github.com/fossasia/visdom/pull/2189) |
-| **FOSSASIA** (`fossasia/visdom`) | `fix: copy opts in parallel_coordinates to prevent mutating caller dict` | `Merged` | [#2133](https://github.com/fossasia/visdom/pull/2133) |
-| **FOSSASIA** (`fossasia/visdom`) | `fix: accept pathlib.Path and PathLike objects in svg and Plotly export` | `Merged` | [#2120](https://github.com/fossasia/visdom/pull/2120) |
-| **NxtLabTech** (`NxtLabTech/DoubtQueue`) | `Prevent taking the next doubt while another doubt is in progress` | `Open` | [#75](https://github.com/NxtLabTech/DoubtQueue/pull/75) |
-| **Zulip** (`zulip/zulip`) | Backend error-handling & timestamp range fix | `Submitted` | [#40396](https://github.com/zulip/zulip/pull/40396) |
-| **OWASP** (`OWASP/Nettacker`) | Dependabot workflow & PR hygiene improvements | `Submitted` | [#1333](https://github.com/OWASP/Nettacker/pull/1333) |
-
----
-
-### Developer Dashboard
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="55%">
-      <img src="https://github-readme-stats.vercel.app/api?username=bhaskarreddy26&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0&count_private=true" alt="Bhaskar's GitHub Stats" width="100%" />
-    </td>
-    <td align="center" width="45%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaskarreddy26&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&langs_count=6" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<img src="https://streak-stats.demolab.com?user=bhaskarreddy26&theme=tokyonight&hide_border=true&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" width="68%" />
-
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhaskarreddy26&bg_color=0f172a&color=94a3b8&line=38bdf8&point=f8fafc&area=true&area_color=1e3a8a&hide_border=true&custom_title=Contribution%20Activity%20Dashboard" alt="Contribution Activity Graph" width="95%" />
-
-</div>
-
----
-
-### Featured Projects
-
-| Project | Description | Stack | Link |
-| :--- | :--- | :--- | :---: |
-| **patchpilot** | Autonomous self-healing CI/CD & agent skill powered by local open-weight SLMs | `Python` | [Repo](https://github.com/bhaskarreddy26/patchpilot) |
-| **DevFlow** | Modern full-stack issue tracker with real-time Slack webhook integrations | `TypeScript` | [Repo](https://github.com/bhaskarreddy26/DevFlow) |
-| **Land.AI** | ILRDVS platform featuring cadastral map workflows and verification | `TypeScript` | [Repo](https://github.com/bhaskarreddy26/Land.AI) |
-| **portfolio** | Personal developer portfolio web application | `TypeScript` `Next.js` | [Repo](https://github.com/bhaskarreddy26/portfolio) |
-| **peblo-tv-mini** | Lightweight Python media & utility project | `Python` | [Repo](https://github.com/bhaskarreddy26/peblo-tv-mini) |
-| **leet-problems** | Data Structures, Algorithms & coding interview solutions | `Java` | [Repo](https://github.com/bhaskarreddy26/leet-problems) |
+- **Full-Stack & Backend Engineering:** Designing RESTful APIs, authentication flows (`JWT`, `Google OAuth`), database schemas, and responsive TypeScript/React interfaces.
+- **AI & ML Exploration:** Building autonomous CI/CD healing workflows with local open-weight SLMs (`PatchPilot`), text embeddings, vector search, and computer vision pipelines.
+- **Open-Source Contributions:** Contributed to **FOSSASIA** (`fossasia/visdom`) with merged bug fixes and feature work, alongside pull requests to **NxtLabTech** (`DoubtQueue`), **Zulip**, and **OWASP Nettacker**.
+- **Problem Solving:** Consistent practice in Data Structures and Algorithms in Java (`leet-problems`) and coding challenges on LeetCode.
 
 ---
 
 ### Tech Stack
 
+#### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,dart,html,css&theme=dark" alt="Programming languages" />
+</p>
+
+#### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter&theme=dark" alt="Frontend development" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0d1117?style=for-the-badge&logo=framer&logoColor=38bdf8" alt="Framer Motion" />
+</p>
+
+#### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark" alt="Backend development" />
+  <img src="https://img.shields.io/badge/REST_APIs-0d1117?style=for-the-badge&logo=fastapi&logoColor=22d3ee" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/JWT_%26_OAuth-0d1117?style=for-the-badge&logo=jsonwebtokens&logoColor=818cf8" alt="JWT and OAuth" />
+</p>
+
+#### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark" alt="Databases" />
+</p>
+
+#### AI & Machine Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" alt="AI and machine learning" />
+  <img src="https://img.shields.io/badge/AI_Agents_%26_SLMs-0d1117?style=for-the-badge&logo=openai&logoColor=38bdf8" alt="AI agents and SLMs" />
+  <img src="https://img.shields.io/badge/Embeddings_%26_Vector_Search-0d1117?style=for-the-badge&logo=python&logoColor=22d3ee" alt="Embeddings and vector search" />
+</p>
+
+#### Cloud & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,aws,gcp,vercel,cloudflare,githubactions&theme=dark" alt="Cloud and DevOps" />
+</p>
+
+#### Developer Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,linux,vscode&theme=dark" alt="Developer tools" />
+</p>
+
+---
+
+### Featured Projects
+
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **PatchPilot** | Autonomous self-healing CI/CD and agent skill powered by local open-weight SLMs for automated failure diagnosis and patching. | `Python` `SLMs` `CI/CD` `GitHub Actions` | [GitHub](https://github.com/bhaskarreddy26/patchpilot) |
+| **DevFlow** | Full-stack issue tracker and collaboration platform with real-time Slack webhook integrations, Kanban workflows, and authentication. | `TypeScript` `React` `Node.js` `MongoDB` `Docker` | [GitHub](https://github.com/bhaskarreddy26/DevFlow) · [Live Demo](https://devflow123.vercel.app) |
+| **Land.AI** | ILRDVS platform featuring cadastral map workflows and digital verification interfaces. | `TypeScript` `Next.js` `Vercel` | [GitHub](https://github.com/bhaskarreddy26/Land.AI) · [Live Demo](https://land-ai-eta.vercel.app) |
+| **Personal Portfolio** | Responsive developer portfolio showcasing engineering experience, architecture notes, and projects. | `TypeScript` `Next.js` `React` `Tailwind CSS` `Framer Motion` | [GitHub](https://github.com/bhaskarreddy26/portfolio) · [Live Demo](https://portfolio-ten-coral-4wupum6ge1.vercel.app) |
+| **Developer Task Tracker** | Full-stack task tracking application with structured REST APIs, input validation, error handling, and testing. | `JavaScript` `React` `Node.js` `Express` | [GitHub](https://github.com/bhaskarreddy26/developer-task-tracker) |
+| **SkillExchange** | Peer-to-peer skill-sharing platform with user profiles, category search, skill-exchange requests, and JWT authentication. | `JavaScript` `React` `Express` `MongoDB` `Vercel` | [GitHub](https://github.com/bhaskarreddy26/skillexchange) · [Live Demo](https://client-cherry-9e98.vercel.app) |
+| **Peblo TV Mini** | Lightweight Python media and streaming utility project. | `Python` | [GitHub](https://github.com/bhaskarreddy26/peblo-tv-mini) |
+
+---
+
+### Open-Source Contributions
+
+| Organization / Repository | Contribution | Pull Request | Status |
+| :--- | :--- | :---: | :---: |
+| **FOSSASIA** (`fossasia/visdom`) | Added support for `pathlib.Path` and `PathLike` objects in SVG and Plotly exports. | [#2120](https://github.com/fossasia/visdom/pull/2120) | <img src="https://img.shields.io/badge/Merged-22c55e?style=flat-square" alt="Merged" /> |
+| **FOSSASIA** (`fossasia/visdom`) | Deep-copied `opts` in `parallel_coordinates` to prevent mutation of caller dictionaries. | [#2133](https://github.com/fossasia/visdom/pull/2133) | <img src="https://img.shields.io/badge/Merged-22c55e?style=flat-square" alt="Merged" /> |
+| **FOSSASIA** (`fossasia/visdom`) | Proposed `vis.gif()` support for animated GIF visualization in Visdom. | [#2189](https://github.com/fossasia/visdom/pull/2189) | <img src="https://img.shields.io/badge/Open-38bdf8?style=flat-square" alt="Open" /> |
+| **NxtLabTech** (`NxtLabTech/DoubtQueue`) | Prevented mentors from claiming a new doubt while another doubt is in progress. | [#75](https://github.com/NxtLabTech/DoubtQueue/pull/75) | <img src="https://img.shields.io/badge/Open-38bdf8?style=flat-square" alt="Open" /> |
+| **Zulip** (`zulip/zulip`) | Worked on backend error handling for timestamp-range queries. | [#40396](https://github.com/zulip/zulip/pull/40396) | <img src="https://img.shields.io/badge/Closed-64748b?style=flat-square" alt="Closed" /> |
+| **OWASP** (`OWASP/Nettacker`) | Proposed Dependabot PR workflow improvements, including labels, grouping, and commit prefixes. | [#1333](https://github.com/OWASP/Nettacker/pull/1333) | <img src="https://img.shields.io/badge/Closed-64748b?style=flat-square" alt="Closed" /> |
+
+---
+
+### GitHub Analytics
+
 <div align="center">
 
-**Languages**
-<br />
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+<a href="https://github.com/bhaskarreddy26">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=bhaskarreddy26&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0&border_color=1e293b" alt="Bhaskar's GitHub stats" />
+</a>
+<a href="https://github.com/bhaskarreddy26">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaskarreddy26&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&border_color=1e293b&langs_count=6" alt="Top languages" />
+</a>
 
 <br />
 
-**Frameworks, AI & Tooling**
-<br />
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+<img src="https://streak-stats.demolab.com?user=bhaskarreddy26&background=0d1117&border=1e293b&ring=38bdf8&fire=22d3ee&currStreakLabel=38bdf8&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" alt="GitHub streak stats" width="68%" />
+
+<br /><br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhaskarreddy26&bg_color=0d1117&color=94a3b8&line=38bdf8&point=22d3ee&area=true&area_color=1e1b4b&border_color=1e293b&custom_title=Contribution%20Activity%20Graph" alt="Contribution activity graph" width="96%" />
+
+<br /><br />
+
+<!-- Contribution snake requires the workflow to generate files on the output branch. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhaskarreddy26/bhaskarreddy26/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhaskarreddy26/bhaskarreddy26/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/bhaskarreddy26/bhaskarreddy26/output/github-contribution-grid-snake-dark.svg" width="96%" />
+</picture>
+
+</div>
+
+---
+
+### Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/u/bhaskarreddy2006/">
+  <img src="https://leetcard.jacoblin.cool/bhaskarreddy2006?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode stats" width="65%" />
+</a>
+
+<br /><br />
+
+<a href="https://github.com/bhaskarreddy26"><img src="https://img.shields.io/badge/GitHub-Profile-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub profile" /></a>
+<a href="https://leetcode.com/u/bhaskarreddy2006/"><img src="https://img.shields.io/badge/LeetCode-DSA%20Profile-0d1117?style=for-the-badge&logo=leetcode&logoColor=22d3ee" alt="LeetCode profile" /></a>
+<a href="https://www.linkedin.com/in/bhaskar-reddy-485575319/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=818cf8" alt="LinkedIn profile" /></a>
 
 </div>
 
 ---
 
 <div align="center">
-  <sub>Updated for 2026 • Open to collaborating on AI tooling, developer infrastructure & open-source projects</sub>
+
+<img src="https://komarev.com/ghpvc/?username=bhaskarreddy26&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS" alt="Profile views" />
+
+<br /><br />
+
+*"Build systems that are simple to reason about, resilient in production, and open to the community."*
+
+Open to collaborating on **full-stack engineering**, **AI developer tools**, and **open-source software** — feel free to reach out at [bhaskarreddy2006js@gmail.com](mailto:bhaskarreddy2006js@gmail.com).
+
 </div>
