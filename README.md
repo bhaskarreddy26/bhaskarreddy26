@@ -124,11 +124,11 @@ I am a **Full-Stack Software Engineer** and **Computer Science (AI) undergraduat
 
 <br /><br />
 
-<!-- Contribution snake requires the workflow to generate files on the output branch. -->
+<!-- 3D Isometric Contribution Graph (generated via GitHub Actions) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhaskarreddy26/bhaskarreddy26/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhaskarreddy26/bhaskarreddy26/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/bhaskarreddy26/bhaskarreddy26/output/github-contribution-grid-snake-dark.svg" width="96%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg" />
+  <img alt="3D Isometric GitHub Contribution Graph" src="./profile-3d-contrib/profile-night-rainbow.svg" width="96%" />
 </picture>
 
 </div>
